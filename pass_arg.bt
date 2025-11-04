@@ -1,0 +1,3 @@
+BEGIN {
+  printf("pass argument: %s\n", str($1));
+}
